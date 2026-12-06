@@ -1,7 +1,6 @@
 * https://www.paladins-inn.de[Paladins Inn]
 * xref:tp:torganized-play:index.adoc[]
-** xref:dcis:dcis:index.adoc[]
-** xref:architecture:arc42:index.adoc[]
+** xref:torg-codex:ROOT:index.adoc[Torg Codex NG]
 * Con Organization
 ** xref:pandurart:manual:index.adoc[]
 ** xref:pandurart:arc42:index.adoc[]
