@@ -2,7 +2,7 @@
 site:
   title: Paladins Inn Software
   url: https://docs.paladins-inn.de
-  start_page: pi:commons:index.adoc
+  start_page: pi:ROOT:index.adoc
   robots: |
     User-agent: *
     Disallow: /impressum.html

@@ -3,4 +3,4 @@ name: pi
 version: ~
 title: Paladins Inn Software
 nav:
-  - modules/commons/pages/_nav.adoc
+  - modules/ROOT/pages/_nav.adoc
