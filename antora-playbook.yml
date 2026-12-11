@@ -10,24 +10,20 @@ site:
 content:
   sources:
     - url: .
-      branches: main
+      branches: ["main"]
       version: false
     - url: https://github.com/Paladins-Inn/foundryvtt-k8s.git
       start_path: docs/
-      branches: main
+      branches: ["main"]
       version: true
     - url: https://github.com/Paladins-Inn/torganized-play-architecture.git
-      start_path: src/main/docs/torganized-play
-      branches: main
+      start_path: docs/
+      branches: ["main"]
       version: false
     - url: https://github.com/Paladins-Inn/torg-codex.git
       start_path: docs/
       branches: ["main"]
       version: false
-    - url: https://github.com/Paladins-Inn/dcis-architecture.git
-      start_path: docs/
-      branches: ["main"]
-      version: true
     - url: https://github.com/Paladins-Inn/pandurart.git
       start_path: docs/
       branches: ["main"]

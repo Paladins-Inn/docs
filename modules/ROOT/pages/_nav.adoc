@@ -1,4 +1,5 @@
 * https://www.paladins-inn.de[Paladins Inn]
+** xref:dcis:ROOT:index.adoc[]
 ** xref:torg-codex:ROOT:index.adoc[Torg Codex NG]
 ** Torg Character Generator
 * Con Organization
