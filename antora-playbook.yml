@@ -24,6 +24,10 @@ content:
       start_path: docs/
       branches: ["main"]
       version: false
+    - url: https://github.com/Paladins-Inn/dcis-architecture.git
+      start_path: docs/
+      branches: ["main"]
+      version: true
     - url: https://github.com/Paladins-Inn/pandurart.git
       start_path: docs/
       branches: ["main"]
