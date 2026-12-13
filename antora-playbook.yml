@@ -2,7 +2,7 @@
 site:
   title: Paladins Inn Software
   url: https://docs.paladins-inn.de
-  start_page: pi:commons:index.adoc
+  start_page: pi:ROOT:index.adoc
   robots: |
     User-agent: *
     Disallow: /impressum.html
@@ -16,18 +16,10 @@ content:
       start_path: docs/
       branches: ["main"]
       version: true
-    - url: https://github.com/Paladins-Inn/torganized-play-architecture.git
-      start_path: docs/
-      branches: ["main"]
-      version: false
     - url: https://github.com/Paladins-Inn/torg-codex.git
       start_path: docs/
       branches: ["main"]
       version: false
-    - url: https://github.com/Paladins-Inn/pandurart.git
-      start_path: docs/
-      branches: ["main"]
-      version: true
     - url: https://github.com/Paladins-Inn/db-updater.git
       start_path: docs/
       branches: ["main"]
