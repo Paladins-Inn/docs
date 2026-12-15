@@ -1,5 +1,5 @@
 * https://www.paladins-inn.de[Paladins Inn]
-** xref:torg-codex:ROOT:index.adoc[Torg Gaming Support]
+** xref:torg:ROOT:index.adoc[Torg Gaming Support]
 ** xref:pandurart:ROOT:index.adoc[Pandur Event Planner]
 * Utitlies
 ** xref:db-updater:ROOT:index.adoc[]

@@ -16,7 +16,7 @@ content:
       start_path: docs/
       branches: ["main"]
       version: true
-    - url: https://github.com/Paladins-Inn/torg-codex.git
+    - url: https://github.com/Paladins-Inn/torg.git
       start_path: docs/
       branches: ["main"]
       version: false
