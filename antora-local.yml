@@ -1,4 +1,9 @@
 ---
+# Local variant of antora-playbook.yml. It has the same configuration, but it reads the content sources from the
+# sibling checkouts in the Paladins-Inn namespace (../<repository>) instead of the Git URLs, and it builds no PDF
+# output (see the extensions below). Antora reads the branch
+# `main` of each local repository; if `main` is checked out, Antora reads its working tree, so uncommitted changes
+# appear in the local build.
 site:
   title: Paladins Inn Software
   url: https://docs.paladins-inn.de
@@ -10,20 +15,20 @@ site:
 content:
   sources:
     - url: .
-      branches: main
+      branches: ["main"]
       version: false
-    - url: ../dcis/dcis-architecture
-      start_path: src/main/docs/torganized-play
-      branches: main
+    - url: ../foundryvtt-k8s
+      start_path: docs/
+      branches: ["main"]
+      version: true
+    - url: ../torg
+      start_path: docs/
+      branches: ["main"]
       version: false
-    - url: ../dcis/dcis-architecture
-      start_path: src/main/docs/dcis
-      branches: main
-      version: false
-    - url: ../dcis/dcis-architecture
-      start_path: src/main/docs/architecture
-      branches: main
-      version: false
+    - url: ../db-updater
+      start_path: docs/
+      branches: ["main"]
+      version: true
 
 urls:
   redirect_facility: static
@@ -44,8 +49,9 @@ ui:
 antora:
   extensions:
     - require: '@antora/lunr-extension'
-    - require: '@antora/pdf-extension'
-    
+    # No '@antora/pdf-extension': the PDF output (antora-assembler.yml) needs Ruby and is built only in the CI
+    # (.github/workflows/publish-docs.yml with antora-playbook.yml).
+
 asciidoc:
   attributes:
     toc: ''
@@ -53,9 +59,9 @@ asciidoc:
     sectnums: ''
     sectnumlevels: 5
     sectanchors: true
-    kroki-server-url: https://kroki.apps.pandur.org
-    plantuml-fetch-diagram: true
-    kroki: temp_image/
+    kroki-server-url: https://kroki.pandur.org
+    kroki-fetch-diagram: true
+    imagesoutdir: temp_image/
   extensions:
     - 'asciidoctor-kroki'
 
