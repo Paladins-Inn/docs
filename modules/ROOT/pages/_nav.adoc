@@ -3,3 +3,5 @@
 ** xref:pandurart:ROOT:index.adoc[Pandur Event Planner]
 * Utitlies
 ** xref:db-updater:ROOT:index.adoc[]
+* Services
+** https://grafana.pandur.org/public-dashboards/f1fefdf8876e4e1bb1a770dc1ef78500[Torg Codex Status]
