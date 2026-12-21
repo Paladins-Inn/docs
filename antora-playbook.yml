@@ -44,7 +44,6 @@ ui:
 antora:
   extensions:
     - require: '@antora/lunr-extension'
-    - require: '@antora/pdf-extension'
 
 asciidoc:
   attributes:
