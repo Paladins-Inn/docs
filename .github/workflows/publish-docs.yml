@@ -32,10 +32,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '18'
-      - name: Install Antora with the Antora Lunr Extension
-        run: npm i antora @antora/lunr-extension asciidoctor-kroki
+      - name: Install Antora and its extensions from the lock file
+        run: npm ci --ignore-scripts
       - name: Generate Site
-        run: npx antora --stacktrace antora-playbook.yml
+        run: npm run build
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v3
         with:
