@@ -29,6 +29,10 @@ content:
       start_path: docs/
       branches: ["main"]
       version: true
+    - url: ../../kaiserpfalz-edv/helm-microservice
+      start_path: docs/
+      branches: [ "main" ]
+      version: true
 
 urls:
   redirect_facility: static

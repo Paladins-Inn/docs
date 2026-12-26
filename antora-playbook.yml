@@ -24,6 +24,10 @@ content:
       start_path: docs/
       branches: ["main"]
       version: true
+    - url: https://github.com/KaiserpfalzEDV/helm-microservice.git
+      start_path: docs/
+      branches: ["main"]
+      version: true
 
 urls:
   redirect_facility: static
